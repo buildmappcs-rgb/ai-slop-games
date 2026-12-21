@@ -1,6 +1,65 @@
 {
  "company": "AI Slop Entertainment",
- "games": [],
+ "games": [
+  {
+   "id": "pick_your_president",
+   "title": "Pick Your President",
+   "tagline": "Every U.S. president. Three lanes. One White House left standing.",
+   "about": "A 5v5 MOBA where the whole history of the presidency settles it on the battlefield. Pick any of the 45 people who held the job, each with their own weapon and four abilities, and push past Lady Liberty and a laser-breathing Mount Rushmore to bring down the enemy White House. Bots fill both teams, so you can play right away.",
+   "facts": [
+    "5v5 against bots",
+    "45 presidents",
+    "Single player"
+   ],
+   "controls": [
+    [
+     "W A S D",
+     "Move"
+    ],
+    [
+     "Mouse",
+     "Aim and attack"
+    ],
+    [
+     "Q E F R",
+     "Abilities"
+    ],
+    [
+     "1 2 3 4",
+     "Upgrade abilities"
+    ],
+    [
+     "B",
+     "Shop"
+    ],
+    [
+     "Tab",
+     "Scoreboard"
+    ],
+    [
+     "F11",
+     "Full screen"
+    ]
+   ],
+   "version": "1.0.0",
+   "exe": "Pick Your President.exe",
+   "size": 74321176,
+   "installed_size": 174856760,
+   "sha256": "84be36a339f8e0de3f645b5b77be3b244fa7270abbcd4b1da24c79357511848b",
+   "url": "https://github.com/buildmappcs-rgb/ai-slop-games/releases/download/pick_your_president-v1.0.0/pick_your_president-1.0.0.zip",
+   "hero": "art/pick_your_president-hero-c0510a99c9.jpg",
+   "tile": "art/pick_your_president-tile-d4b65dcc25.png",
+   "news": [
+    {
+     "version": "1.0.0",
+     "date": "2026-12-21",
+     "lines": [
+      "First release: 45 presidents, three lanes, 5v5 against bots"
+     ]
+    }
+   ]
+  }
+ ],
  "launcher": {
   "version": "1.0.0",
   "url": "https://github.com/buildmappcs-rgb/ai-slop-games/releases/download/launcher-v1.0.0/AI.Slop.Launcher.exe",
