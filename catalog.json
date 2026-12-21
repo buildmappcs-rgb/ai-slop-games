@@ -61,9 +61,9 @@
   }
  ],
  "launcher": {
-  "version": "1.0.0",
-  "url": "https://github.com/buildmappcs-rgb/ai-slop-games/releases/download/launcher-v1.0.0/AI.Slop.Launcher.exe",
-  "size": 47354296,
-  "sha256": "1aedc59ecc162de68781074e6202809d7839bb31fb7a872c471deb5af03b45a5"
+  "version": "1.0.1",
+  "url": "https://github.com/buildmappcs-rgb/ai-slop-games/releases/download/launcher-v1.0.1/AI.Slop.Launcher.exe",
+  "size": 47354398,
+  "sha256": "55b6eb3f8a6970658f27b22ffdf81a7a5f02565b935828a1cca3b963b93c2479"
  }
 }
