@@ -77,6 +77,76 @@
      ]
     }
    ]
+  },
+  {
+   "id": "dungeon_crawler",
+   "title": "Tallowmere: The Wakeful Vaults",
+   "tagline": "The old watch won't stay buried. Someone has to go down there.",
+   "about": "A third person dungeon crawler. Make your own hero, explore a walled city built in rings around a lonely mountain, and climb the stair to the giant door of the Wakeful Vaults. Below, the city's old watchmen are up and walking again. Fight through the halls, read the five tablets to find out what happened, and lay the old captain to rest. Level up and spend your points in a skill tree, alone or with friends online.",
+   "facts": [
+    "Make your own hero",
+    "Five classes with skill trees",
+    "Play with friends online"
+   ],
+   "controls": [
+    [
+     "W A S D",
+     "Move"
+    ],
+    [
+     "Mouse",
+     "Aim"
+    ],
+    [
+     "Left click",
+     "Attack"
+    ],
+    [
+     "Right click",
+     "Block or class skill"
+    ],
+    [
+     "1 2 3",
+     "Abilities"
+    ],
+    [
+     "E",
+     "Talk, read, open"
+    ],
+    [
+     "K",
+     "Skill tree"
+    ],
+    [
+     "V",
+     "Change camera"
+    ],
+    [
+     "Esc",
+     "Menu and settings"
+    ],
+    [
+     "F11",
+     "Full screen"
+    ]
+   ],
+   "version": "1.0.0",
+   "exe": "Tallowmere The Wakeful Vaults.exe",
+   "size": 37634299,
+   "installed_size": 89761705,
+   "sha256": "9319e2e9361d8c7d3445e9137de4b10b1bee1e26e671c33946f58dbcbf2020f7",
+   "url": "https://github.com/buildmappcs-rgb/ai-slop-games/releases/download/dungeon_crawler-v1.0.0/dungeon_crawler-1.0.0.zip",
+   "hero": "art/dungeon_crawler-hero-279f7b6b23.jpg",
+   "tile": "art/dungeon_crawler-tile-305fb8c1cd.png",
+   "news": [
+    {
+     "version": "1.0.0",
+     "date": "2026-12-23",
+     "lines": [
+      "First release"
+     ]
+    }
+   ]
   }
  ],
  "launcher": {
