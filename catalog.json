@@ -45,15 +45,23 @@
      "Full screen"
     ]
    ],
-   "version": "1.2.0",
+   "version": "1.2.1",
    "exe": "Pick Your President.exe",
-   "size": 127699976,
-   "installed_size": 267379653,
-   "sha256": "2e66a015f49f0782234fb978a56be1f06034450c7568e341b89e8e534b3f2ef1",
-   "url": "https://github.com/buildmappcs-rgb/ai-slop-games/releases/download/pick_your_president-v1.2.0/pick_your_president-1.2.0.zip",
+   "size": 127701036,
+   "installed_size": 267380368,
+   "sha256": "dd600f7581f7ebe755aeef504d1a370a563b35a8610042ecb7552488f6ca6e9f",
+   "url": "https://github.com/buildmappcs-rgb/ai-slop-games/releases/download/pick_your_president-v1.2.1/pick_your_president-1.2.1.zip",
    "hero": "art/pick_your_president-hero-c0510a99c9.jpg",
    "tile": "art/pick_your_president-tile-7b3ab403f5.png",
    "news": [
+    {
+     "version": "1.2.1",
+     "date": "2026-12-23",
+     "lines": [
+      "Fixed: walking out of the King's cave could throw you, or a bot, all the way across the map",
+      "Bots no longer get stuck behind the White House after a visit to the King"
+     ]
+    },
     {
      "version": "1.2.0",
      "date": "2026-12-23",
