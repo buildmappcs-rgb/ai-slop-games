@@ -45,15 +45,22 @@
      "Full screen"
     ]
    ],
-   "version": "1.1.0",
+   "version": "1.1.1",
    "exe": "Pick Your President.exe",
-   "size": 76309677,
-   "installed_size": 178651879,
-   "sha256": "b4dd3696fa4613e1e9db5f150540292224ccb9592453012f3217e7d3d6431811",
-   "url": "https://github.com/buildmappcs-rgb/ai-slop-games/releases/download/pick_your_president-v1.1.0/pick_your_president-1.1.0.zip",
+   "size": 80807931,
+   "installed_size": 183100693,
+   "sha256": "506966782f8933939b32db52f15134e0f5f0dd93148ef0bf81b175cfe60fc5ea",
+   "url": "https://github.com/buildmappcs-rgb/ai-slop-games/releases/download/pick_your_president-v1.1.1/pick_your_president-1.1.1.zip",
    "hero": "art/pick_your_president-hero-c0510a99c9.jpg",
    "tile": "art/pick_your_president-tile-7b3ab403f5.png",
    "news": [
+    {
+     "version": "1.1.1",
+     "date": "2026-12-23",
+     "lines": [
+      "New icons for all 45 presidents: they now look like their characters in the game"
+     ]
+    },
     {
      "version": "1.1.0",
      "date": "2026-12-22",
