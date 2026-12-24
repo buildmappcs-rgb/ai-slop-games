@@ -45,15 +45,28 @@
      "Full screen"
     ]
    ],
-   "version": "1.1.1",
+   "version": "1.2.0",
    "exe": "Pick Your President.exe",
-   "size": 80807931,
-   "installed_size": 183100693,
-   "sha256": "506966782f8933939b32db52f15134e0f5f0dd93148ef0bf81b175cfe60fc5ea",
-   "url": "https://github.com/buildmappcs-rgb/ai-slop-games/releases/download/pick_your_president-v1.1.1/pick_your_president-1.1.1.zip",
+   "size": 127699976,
+   "installed_size": 267379653,
+   "sha256": "2e66a015f49f0782234fb978a56be1f06034450c7568e341b89e8e534b3f2ef1",
+   "url": "https://github.com/buildmappcs-rgb/ai-slop-games/releases/download/pick_your_president-v1.2.0/pick_your_president-1.2.0.zip",
    "hero": "art/pick_your_president-hero-c0510a99c9.jpg",
    "tile": "art/pick_your_president-tile-7b3ab403f5.png",
    "news": [
+    {
+     "version": "1.2.0",
+     "date": "2026-12-23",
+     "lines": [
+      "A whole new painted look for the entire game",
+      "All 45 presidents remade, with new portraits",
+      "A new map: cliffs, forests, a river, waterfalls and bridges",
+      "A grand new White House for both teams",
+      "King George III has a new look and a new arena",
+      "New bears and eagles, and a minimap that shows the real map",
+      "Watch out for the Tax Collector: he wanders the river and takes your gold"
+     ]
+    },
     {
      "version": "1.1.1",
      "date": "2026-12-23",
